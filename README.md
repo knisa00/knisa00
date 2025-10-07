@@ -1,16 +1,29 @@
-## Hi there 👋
 
-<!--
-**knisa00/knisa00** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hi, I'm Nisa! 👋
 
-Here are some ideas to get you started:
+🎓 **Bachelor of Computer Science (Data Engineering)** student at **Universiti Teknologi Malaysia (UTM)**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🧑‍🎓 Academic Background
+- 🏫 **UPSR:** SK Bukit Jarum  
+- 🎒 **SPM:** SMS Pasir Puteh  
+- 🎓 **Foundation:** UiTM Dengkil  
+- 💻 **Degree:** UTM Skudai  
+
+---
+
+### ✨ Co-curricular Activities
+
+#### 🏐 Volleyball
+- 🏆 **MSSM 2018** – Represented **Kelantan team** in **Perak**  
+- 🌍 **Inter-Border Sports 2024** – **Kelantan vs Narathiwat**, held in **Thailand**  
+- 🎯 **MASUM 2025** – Represented **UTM team** in **Terengganu**
+
+#### 🏊‍♀️ Swimming
+- Currently taking a **swimming course** to improve skills and endurance
+
+#### 🧑‍💼 Committee Involvement
+- 💻 **EXCO Multimedia**, *Himpunan Siswazah Kelantan (HIMSAK)* **2024/2025**
+
+---
