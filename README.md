@@ -41,13 +41,8 @@
 - ![Dance Icon](https://img.icons8.com/ios-filled/50/000000/dancing.png) Workout Dances
 - ![Singing Icon](https://img.icons8.com/ios-filled/50/000000/microphone.png) Singing
 
-### 🤝Let's connect 
+### 🤝 Let's Connect  
 
-[![Instagram](https://img.icons8.com/fluency/48/instagram-new.png)](https://instagram.com/_.oukey)  
-**Instagram:** [@_.oukey](https://instagram.com/_.oukey)
-
-[![Email](https://img.icons8.com/color/48/000000/gmail-new.png)](mailto:knisa74800@gmail.com)  
-**Personal Email:** knisa74800@gmail.com
-
-[![LinkedIn](https://img.icons8.com/fluency/48/linkedin.png)](https://www.linkedin.com/in/khairunnisa-najani)  
-**LinkedIn:** [Khairunnisa NaJani](https://www.linkedin.com/in/khairunnisa-najani)
+- <a href="https://www.linkedin.com/in/khairunnisa-najani-449853368?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank"><img src="https://img.icons8.com/color/48/000000/linkedin.png" alt="LinkedIn" width="30"/> </a> LINKEDIN  
+- <a href="https://instagram.com/_.oukey" target="_blank"><img src="https://img.icons8.com/fluency/48/instagram-new.png" alt="Instagram" width="30"/> </a> INSTAGRAM  
+- <a href="mailto:knisa74800@gmail.com" target="_blank"><img src="https://img.icons8.com/color/48/000000/gmail-new.png" alt="Email" width="30"/> </a> PERSONAL EMAIL  
